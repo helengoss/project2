@@ -1,4 +1,8 @@
 # project2
+
+https://helengoss.github.io/project2/
+
+
 Building a four page website (home/about/services/contact)
 Using flex box with flexbox alignment for element positioning
 
