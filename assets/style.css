@@ -1,0 +1,96 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  color: #560a7c;
+  text-align: centre;
+}
+
+/* Header */
+header {
+  padding: 60px;
+  text-align: center;
+  background: #e4ac11;
+  color: #560a7c;
+}
+
+/* Navigation bar */
+.navbar {
+  display: flex;
+  background-color: #560a7c;
+}
+
+/* Navigation bar links */
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #e4ac11;
+  color: black;
+}
+
+/* images */
+
+img {
+  border-radius: 12px;
+  border: 3px solid #e2601a;
+  width: 100%;
+  Height: 100%;
+}
+
+/* Styling blockquote with ::before and ::after */
+blockquote {
+    font-style: italic;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 3px solid #e2601a;
+    padding: 10px 20px;
+    background-color: #560a7c;
+    color: #ccc;
+    position: relative;
+}
+
+/* Add quotation marks with pseudo-elements */
+blockquote::before {
+    content: "“";
+    font-size: 2rem;
+    color: #560a7c;
+    position: absolute;
+    top: -10px;
+    left: -20px;
+}
+
+blockquote::after {
+    content: "”";
+    font-size: 2rem;
+    color: #560a7c;
+    position: absolute;
+    bottom: -10px;
+    right: -20px;
+}
+
+/* Footer */
+footer {
+  padding: 10px;
+  text-align: center;
+  background: #e2601a;
+}
+
+/* Responsive layout - when the screen is less than 700px stack instead of side by side */
+@media screen and (max-width: 700px) {
+  .container, .navbar {   
+    flex-direction: column;
+  }
+}
