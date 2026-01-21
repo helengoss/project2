@@ -16,10 +16,6 @@ Media querie changes when screens are less than 700 px
 
 still to do:
 
-<section> for another page
-
-Content for about/services & contact pages
-
-Form on contact page
+Flex box the Form on contact page
 
 CSS Variables

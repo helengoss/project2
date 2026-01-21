@@ -13,12 +13,26 @@ h1 {
   text-align: centre;
 }
 
+/* Image */
+img {
+  border-radius: 12px;
+  border: 3px solid #e2601a;
+}
+
 /* Header */
 header {
   padding: 60px;
   text-align: center;
   background: #e4ac11;
   color: #560a7c;
+}
+
+/* section */
+section {
+  padding: 60px;
+  text-align: center;
+  background: #560a7c;
+  color: #e4ac11;
 }
 
 /* Navigation bar */
@@ -41,14 +55,7 @@ header {
   color: black;
 }
 
-/* images */
 
-img {
-  border-radius: 12px;
-  border: 3px solid #e2601a;
-  width: 100%;
-  Height: 100%;
-}
 
 /* Styling blockquote with ::before and ::after */
 blockquote {
@@ -88,7 +95,7 @@ footer {
   background: #e2601a;
 }
 
-/* Responsive layout - when the screen is less than 700px stack instead of side by side */
+/* Media Query Responsive layout - when the screen is less than 700px stack instead of side by side */
 @media screen and (max-width: 700px) {
   .container, .navbar {   
     flex-direction: column;
