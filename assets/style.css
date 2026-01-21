@@ -1,4 +1,17 @@
 
+/* CSS variables for colors */
+
+:root {
+  --primary-color: #e2601a;
+  --secondary-color: #560a7c;
+  --background-primary: #e4ac11;
+  --background-light: #f2f2f2;
+  --blockquote-text: #ccc;
+  --text-dark: #333333;
+  --white: #ffffff;
+  --black: #000;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -9,41 +22,48 @@ body {
 }
 
 h1 {
-  color: #560a7c;
+  color: var(--primary-color);
   text-align: center;
 }
 
 /* Image */
 img {
   border-radius: 12px;
-  border: 3px solid #e2601a;
+  border: 3px solid var(--primary-color);
+}
+
+/* top of the page */
+.top {
+  background-color: var(--primary-color);
+  padding: 5px;
+  text-align: center;
 }
 
 /* Header */
 header {
   padding: 60px;
   text-align: center;
-  background: #e4ac11;
-  color: #560a7c;
+  background: var(--background-primary);
+  color: var(--primary-color)
 }
 
 /* section */
 section {
   padding: 60px;
   text-align: center;
-  background: #560a7c;
-  color: #e4ac11;
+  background: var(--secondary-color);
+  color: var(--background-primary);
 }
 
 /* Navigation bar */
 .navbar {
   display: flex;
-  background-color: #560a7c;
+  background-color: var(--secondary-color);
 }
 
 /* Navigation bar links */
 .navbar a {
-  color: white;
+  color: var(--white);
   padding: 14px 20px;
   text-decoration: none;
   text-align: center;
@@ -51,8 +71,8 @@ section {
 
 /* Change color on hover */
 .navbar a:hover {
-  background-color: #e4ac11;
-  color: black;
+  background-color: var(--background-primary);
+  color: var(--black);
 }
 
 
@@ -62,10 +82,10 @@ blockquote {
     font-style: italic;
     margin: 20px 0;
     border-radius: 12px;
-    border: 3px solid #e2601a;
+    border: 3px solid var(--primary-color);
     padding: 10px 20px;
-    background-color: #560a7c;
-    color: #ccc;
+    background-color: var(--secondary-color);
+    color: var(--blockquote-text);
     position: relative;
 }
 
@@ -73,7 +93,7 @@ blockquote {
 blockquote::before {
     content: "“";
     font-size: 2rem;
-    color: #560a7c;
+    color: var(--primary-color);
     position: absolute;
     top: -10px;
     left: -20px;
@@ -82,13 +102,20 @@ blockquote::before {
 blockquote::after {
     content: "”";
     font-size: 2rem;
-    color: #560a7c;
+    color: var(--primary-color);
     position: absolute;
     bottom: -10px;
     right: -20px;
 }
 
 /* form */
+
+form {
+  border-radius: 5px;
+  background-color: var(--background-light);
+  padding: 20px;
+}
+
 .form-wrapper {
   display: flex;
   justify-content: center;
@@ -101,8 +128,8 @@ blockquote::after {
   gap: 15px;
   width: 100%;
   max-width: 500px;
-  color: #e2601a;
-  background-color: #e4ac11;
+  color: var(--primary-color);
+  background-color: var(--background-primary);
   padding: 20px;
   border-radius: 5px;
 }
@@ -121,8 +148,8 @@ input[type="email"] {
 /* button on form */
 .submit-btn {
   padding: 12px 20px;
-  background-color: #e2601a;
-  color: #ffffff;
+  background-color: var(--primary-color);
+  color: var(--white);
   font-size: 16px;
   font-weight: 600;
   align-self: center;
@@ -132,7 +159,7 @@ input[type="email"] {
   transition: background-color 0.3s ease, transform 0.2s ease;
 }
 .submit-btn:hover {
-  background-color: #c94f12;
+  background-color: var(--secondary-color);
   transform: translateY(-1px);
 }
 
@@ -140,7 +167,7 @@ input[type="email"] {
 footer {
   padding: 10px;
   text-align: center;
-  background: #e2601a;
+  background: var(--primary-color);
 }
 
 /* Media Query Responsive layout - when the screen is less than 700px stack instead of side by side */

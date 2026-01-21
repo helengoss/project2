@@ -12,10 +12,6 @@ Adapts to mobile, tablet and desktop
 
 Media querie changes when screens are less than 700 px
 
+put form in a flexbox
 
-
-still to do:
-
-Flex box the Form on contact page
-
-CSS Variables
+created CSS variables to control the colors sitewide
